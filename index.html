@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BMI Calculator</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+
+<body>
+
+    <div class="container d-flex align-items-center justify-content-center min-vh-100">
+
+        <div class="row w-100 justify-content-center gx-5">
+
+            <!-- LEFT SIDE -->
+            <div class="col-md-5">
+
+                <h2 class="title mb-4">BMI Calculator</h2>
+
+                <div class="mb-4 d-none" id="error">
+                    <div class="alert alert-danger" role="alert">
+                        Please provide valid height and weight values.
+                    </div>
+                </div>
+                <!-- Weight -->
+                <div class="mb-4">
+
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <label class="range-label">Weight</label>
+                    </div>
+
+                    <input type="text" class="form-control" id="weight" placeholder="Enter weight in kg">
+
+                    <p class="range-text mt-2">Your weight in kilograms</p>
+
+                </div>
+
+                <!-- Height -->
+                <div>
+
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <label class="range-label">Height</label>
+                    </div>
+
+                    <input type="text" class="form-control" id="height" placeholder="Enter height in cm">
+
+                    <p class="range-text mt-2">Your height in centimeters</p>
+
+                </div>
+                <div class="d-flex justify-content-end">
+                    <button class="btn btn-primary" id="calculate">Calculate BMI</button>
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT SIDE -->
+            <div class="col-md-5">
+
+                <div class="bmi-card" id="bmi-card">
+
+                    <h4>BMI</h4>
+                    <p class="text-muted ">Body Mass Index</p>
+                    <div class="spinner d-none text-center" id="spinner">
+                        <div class="spinner-border text-primary" role="status">
+                            <span class="visually-hidden">Loading...</span>
+                        </div>
+                    </div>
+                    <div class="d-flex flex-column">
+                        <div class="bmi-value d-none" id="bmi-value">
+                            24.22 kg/m²
+                        </div>
+                        <span class="alert d-none" id="bmi-alert"></span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
